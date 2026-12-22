@@ -22,8 +22,14 @@
         <mxCell id="KXvRhl1uCDEPFEUqZRCK-3" value="快速均值 31维" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="200" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="KXvRhl1uCDEPFEUqZRCK-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KXvRhl1uCDEPFEUqZRCK-4" target="KXvRhl1uCDEPFEUqZRCK-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="KXvRhl1uCDEPFEUqZRCK-4" value="慢基线残差 31维" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="280" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KXvRhl1uCDEPFEUqZRCK-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KXvRhl1uCDEPFEUqZRCK-5" target="KXvRhl1uCDEPFEUqZRCK-12">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="KXvRhl1uCDEPFEUqZRCK-5" value="对数波动 31维" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="360" width="120" height="60" as="geometry" />
@@ -42,6 +48,9 @@
         </mxCell>
         <mxCell id="KXvRhl1uCDEPFEUqZRCK-6" value="特征标准化31维" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="220" y="240" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KXvRhl1uCDEPFEUqZRCK-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KXvRhl1uCDEPFEUqZRCK-12" target="KXvRhl1uCDEPFEUqZRCK-14">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="KXvRhl1uCDEPFEUqZRCK-12" value="拼接 248维" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="560" y="240" width="120" height="60" as="geometry" />
