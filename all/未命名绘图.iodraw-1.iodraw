@@ -10,8 +10,14 @@
         <mxCell id="KXvRhl1uCDEPFEUqZRCK-1" value="单段脑电3000点" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="60" y="240" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="KXvRhl1uCDEPFEUqZRCK-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KXvRhl1uCDEPFEUqZRCK-2" target="KXvRhl1uCDEPFEUqZRCK-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="KXvRhl1uCDEPFEUqZRCK-2" value="五个时延位置 155维" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KXvRhl1uCDEPFEUqZRCK-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KXvRhl1uCDEPFEUqZRCK-3" target="KXvRhl1uCDEPFEUqZRCK-12">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="KXvRhl1uCDEPFEUqZRCK-3" value="快速均值 31维" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="200" width="120" height="60" as="geometry" />
