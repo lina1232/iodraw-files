@@ -16,7 +16,7 @@
         <mxCell id="KXvRhl1uCDEPFEUqZRCK-3" value="快速均值 31维" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="200" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="KXvRhl1uCDEPFEUqZRCK-4" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="KXvRhl1uCDEPFEUqZRCK-4" value="慢基线残差 31维" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="280" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="KXvRhl1uCDEPFEUqZRCK-5" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
